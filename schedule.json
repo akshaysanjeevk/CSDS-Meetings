@@ -1,11 +1,6 @@
 {
-  "generated_on": "2026-12-03",
+  "generated_on": "2026-12-09",
   "meetings": [
-    {
-      "date": "2026-12-04",
-      "time": "14:00",
-      "speaker": "Hareesh J."
-    },
     {
       "date": "2026-12-11",
       "time": "14:00",
@@ -40,6 +35,11 @@
       "date": "2027-01-22",
       "time": "14:00",
       "speaker": "Prateek Yadav"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "14:00",
+      "speaker": "Ananta Dutta"
     }
   ]
 }
